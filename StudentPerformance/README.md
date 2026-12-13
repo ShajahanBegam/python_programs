@@ -65,9 +65,3 @@ Output
 - Highest subject marks
 - Three visualization graphs
 - "student_analysis_result.csv"
-
-Conclusion
-
-This project helps analyze student academic performance and understand results through calculations and data visualization.
-
-Project Type: Beginner Python Data Analysis Project
